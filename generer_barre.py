@@ -10,6 +10,17 @@ COUL = {"Toussaint": "#f59e0b", "Noël": "#ef4444", "Hiver": "#38bdf8", "Printem
 EMO = {"Toussaint": "🍂", "Noël": "🎄", "Hiver": "⛷️", "Printemps": "🌸", "Ascension": "🌤️"}
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
+
+KORO = """<g transform="translate({x:.1f},{y})">
+<circle cx="0" cy="0" r="17" fill="#ffe14d" stroke="#1a1a2e" stroke-width="2"/>
+<path d="M-12 -9 Q0 -14 12 -9 M-15 -2 Q0 -8 15 -2" stroke="#e8b800" stroke-width="1.6" fill="none"/>
+<ellipse cx="-6" cy="-3" rx="3.4" ry="4.2" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="-5.5" cy="-3" r="1.4" fill="#1a1a2e"/>
+<ellipse cx="6" cy="-3" rx="3.4" ry="4.2" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="6.5" cy="-3" r="1.4" fill="#1a1a2e"/>
+<path d="M-10 4 Q0 17 10 4 Q0 8 -10 4 Z" fill="#1a1a2e"/>
+<path d="M-6 6.5 Q0 9 6 6.5" stroke="#fff" stroke-width="1.4" fill="none"/>
+<circle cx="-12" cy="3" r="2.2" fill="#fb923c" opacity=".7"/><circle cx="12" cy="3" r="2.2" fill="#fb923c" opacity=".7"/>
+</g>"""
+
 def fmt(d): return f"{d.day} {MOIS[d.month-1]}"
 
 def jour_local(s):
@@ -88,7 +99,7 @@ def main():
 <rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13" fill="#e2e8f0"/>
 <g clip-path="url(#c)">{seg}<rect x="{X0}" y="{Y}" width="{pos*XW:.1f}" height="26" fill="url(#g)" opacity=".88"/></g>
 <rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13" fill="none" stroke="#1a1a2e" stroke-width="2"/>
-{flag}<text x="{px:.1f}" y="{Y-4}" font-size="28" text-anchor="middle">🎒</text>
+{flag}{KORO.format(x=px, y=Y-4)}
 {leg}
 <text x="30" y="{H-12}" font-size="11" font-style="italic" fill="#64748b">Calendrier officiel — académie de {LOCATION} (zone C) · mis à jour le {fmt(auj)}</text>
 </svg>'''
