@@ -1,0 +1,19 @@
+name: Mise à jour de la barre
+on:
+  schedule:
+    - cron: "0 4 * * *"   # tous les jours vers 5h-6h (heure de Paris)
+  workflow_dispatch:       # bouton pour lancer à la main
+permissions:
+  contents: write
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 generer_barre.py
+      - run: |
+          git config user.name "robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add barre.svg
+          git commit -m "maj barre" || echo "rien à changer"
+          git push
