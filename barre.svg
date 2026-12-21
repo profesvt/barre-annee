@@ -1,22 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 190" width="100%" font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#1a1a2e">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 224" width="100%" font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#1a1a2e">
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#34d399"/><stop offset=".6" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
-<clipPath id="c"><rect x="30" y="92" width="800" height="26" rx="13"/></clipPath></defs>
-<rect x="2" y="2" width="856" height="186" rx="14" fill="#f0fdf4" stroke="#1a1a2e" stroke-width="2"/>
-<text x="30" y="38" font-size="20" font-weight="700">🎒 Où en est-on dans l’année ?</text>
+<clipPath id="c"><rect x="30" y="126" width="800" height="26" rx="13"/></clipPath></defs>
+<rect x="2" y="2" width="856" height="220" rx="14" fill="#f0fdf4" stroke="#1a1a2e" stroke-width="2"/>
+<text x="30" y="38" font-size="20" font-weight="700">🎓 Où en est-on dans l’année ?</text>
 <text x="830" y="38" font-size="14" font-weight="700" fill="#047857" text-anchor="end">37 % de l’année faite</text>
 <text x="30" y="64" font-size="15.5">🎄 Bonnes vacances ! Retour en classe le 4 janvier (dans 14 jours).</text>
-<rect x="30" y="92" width="800" height="26" rx="13" fill="#e2e8f0"/>
-<g clip-path="url(#c)"><rect x="152.9" y="92" width="41.8" height="26" fill="#f59e0b"/><rect x="317.6" y="92" width="41.8" height="26" fill="#ef4444"/><rect x="445.7" y="92" width="41.8" height="26" fill="#38bdf8"/><rect x="592.1" y="92" width="41.8" height="26" fill="#22c55e"/><rect x="681.0" y="92" width="8.0" height="26" fill="#a78bfa"/><rect x="806.5" y="92" width="10" height="26" fill="#dc2626"/><rect x="30" y="92" width="292.8" height="26" fill="url(#g)" opacity=".88"/></g>
-<rect x="30" y="92" width="800" height="26" rx="13" fill="none" stroke="#1a1a2e" stroke-width="2"/>
-<text x="806.5" y="88" font-size="22">🚩</text><g transform="translate(322.8,88)">
-<circle cx="0" cy="0" r="17" fill="#ffe14d" stroke="#1a1a2e" stroke-width="2"/>
-<path d="M-12 -9 Q0 -14 12 -9 M-15 -2 Q0 -8 15 -2" stroke="#e8b800" stroke-width="1.6" fill="none"/>
-<ellipse cx="-6" cy="-3" rx="3.4" ry="4.2" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="-5.5" cy="-3" r="1.4" fill="#1a1a2e"/>
-<ellipse cx="6" cy="-3" rx="3.4" ry="4.2" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="6.5" cy="-3" r="1.4" fill="#1a1a2e"/>
-<path d="M-10 4 Q0 17 10 4 Q0 8 -10 4 Z" fill="#1a1a2e"/>
-<path d="M-6 6.5 Q0 9 6 6.5" stroke="#fff" stroke-width="1.4" fill="none"/>
-<circle cx="-12" cy="3" r="2.2" fill="#fb923c" opacity=".7"/><circle cx="12" cy="3" r="2.2" fill="#fb923c" opacity=".7"/>
+<rect x="30" y="126" width="800" height="26" rx="13" fill="#e2e8f0"/>
+<g clip-path="url(#c)"><rect x="152.9" y="126" width="41.8" height="26" fill="#f59e0b"/><rect x="317.6" y="126" width="41.8" height="26" fill="#ef4444"/><rect x="445.7" y="126" width="41.8" height="26" fill="#38bdf8"/><rect x="592.1" y="126" width="41.8" height="26" fill="#22c55e"/><rect x="681.0" y="126" width="8.0" height="26" fill="#a78bfa"/><rect x="806.5" y="126" width="10" height="26" fill="#dc2626"/><rect x="30" y="126" width="292.8" height="26" fill="url(#g)" opacity=".88"/></g>
+<rect x="30" y="126" width="800" height="26" rx="13" fill="none" stroke="#1a1a2e" stroke-width="2"/>
+<text x="806.5" y="122" font-size="22">🚩</text><g transform="translate(322.8,110) scale(1.15)">
+<g fill="none" stroke-linecap="round">
+<path d="M-8 13 Q-12 20 -7 25 Q-4 29 -9 33" stroke="#1a1a2e" stroke-width="6.5"/>
+<path d="M0 14 Q4 22 -1 27 Q-4 31 1 35" stroke="#1a1a2e" stroke-width="6.5"/>
+<path d="M8 13 Q12 20 7 25 Q4 29 9 33" stroke="#1a1a2e" stroke-width="6.5"/>
+<path d="M-8 13 Q-12 20 -7 25 Q-4 29 -9 33" stroke="#ffd93b" stroke-width="3.8"/>
+<path d="M0 14 Q4 22 -1 27 Q-4 31 1 35" stroke="#ffd93b" stroke-width="3.8"/>
+<path d="M8 13 Q12 20 7 25 Q4 29 9 33" stroke="#ffd93b" stroke-width="3.8"/>
 </g>
-<rect x="30" y="135" width="111" height="22" rx="11" fill="#fff" stroke="#f59e0b"/><circle cx="42" cy="146" r="5" fill="#f59e0b"/><text x="53" y="150" font-size="12.5">🍂 Toussaint</text><rect x="149" y="135" width="76" height="22" rx="11" fill="#fff" stroke="#ef4444"/><circle cx="161" cy="146" r="5" fill="#ef4444"/><text x="172" y="150" font-size="12.5">🎄 Noël</text><rect x="233" y="135" width="90" height="22" rx="11" fill="#fff" stroke="#38bdf8"/><circle cx="245" cy="146" r="5" fill="#38bdf8"/><text x="256" y="150" font-size="12.5">⛷️ Hiver</text><rect x="331" y="135" width="111" height="22" rx="11" fill="#fff" stroke="#22c55e"/><circle cx="343" cy="146" r="5" fill="#22c55e"/><text x="354" y="150" font-size="12.5">🌸 Printemps</text><rect x="450" y="135" width="118" height="22" rx="11" fill="#fff" stroke="#a78bfa"/><circle cx="462" cy="146" r="5" fill="#a78bfa"/><text x="473" y="150" font-size="12.5">🌤️ Ascension</text><rect x="576" y="135" width="160" height="22" rx="11" fill="#fff" stroke="#dc2626"/><circle cx="588" cy="146" r="5" fill="#dc2626"/><text x="599" y="150" font-size="12.5">🚩 DNB · 24-25 juin</text>
-<text x="30" y="178" font-size="11" font-style="italic" fill="#64748b">Calendrier officiel — académie de Montpellier (zone C) · mis à jour le 21 décembre</text>
+<circle cx="0" cy="0" r="16" fill="#ffd93b" stroke="#1a1a2e" stroke-width="2"/>
+<path d="M-13 -5 Q0 -9 13 -5 M-14 3 Q0 -1 14 3 M-6 -14 Q-9 0 -6 12 M6 -14 Q9 0 6 12" stroke="#e6b400" stroke-width=".9" fill="none" opacity=".8"/>
+<circle cx="-6" cy="-2" r="3.6" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="-5.6" cy="-2" r="1.1" fill="#1a1a2e"/>
+<circle cx="6" cy="-2" r="3.6" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="6.4" cy="-2" r="1.1" fill="#1a1a2e"/>
+<path d="M-12 5 Q0 15 12 5" stroke="#1a1a2e" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-12 5 l-2 -2 M12 5 l2 -2" stroke="#1a1a2e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M-10 -10 L-10 -17 Q0 -13 10 -17 L10 -10 Q0 -7 -10 -10 Z" fill="#111" stroke="#fff" stroke-width=".6"/>
+<polygon points="-23,-19 0,-28 23,-19 0,-11" fill="#111" stroke="#fff" stroke-width=".8"/>
+<path d="M21 -19.5 L23 -8" stroke="#f5b301" stroke-width="1.4"/><circle cx="23" cy="-7" r="1.8" fill="#f5b301"/>
+</g>
+<rect x="30" y="169" width="111" height="22" rx="11" fill="#fff" stroke="#f59e0b"/><circle cx="42" cy="180" r="5" fill="#f59e0b"/><text x="53" y="184" font-size="12.5">🍂 Toussaint</text><rect x="149" y="169" width="76" height="22" rx="11" fill="#fff" stroke="#ef4444"/><circle cx="161" cy="180" r="5" fill="#ef4444"/><text x="172" y="184" font-size="12.5">🎄 Noël</text><rect x="233" y="169" width="90" height="22" rx="11" fill="#fff" stroke="#38bdf8"/><circle cx="245" cy="180" r="5" fill="#38bdf8"/><text x="256" y="184" font-size="12.5">⛷️ Hiver</text><rect x="331" y="169" width="111" height="22" rx="11" fill="#fff" stroke="#22c55e"/><circle cx="343" cy="180" r="5" fill="#22c55e"/><text x="354" y="184" font-size="12.5">🌸 Printemps</text><rect x="450" y="169" width="118" height="22" rx="11" fill="#fff" stroke="#a78bfa"/><circle cx="462" cy="180" r="5" fill="#a78bfa"/><text x="473" y="184" font-size="12.5">🌤️ Ascension</text><rect x="576" y="169" width="160" height="22" rx="11" fill="#fff" stroke="#dc2626"/><circle cx="588" cy="180" r="5" fill="#dc2626"/><text x="599" y="184" font-size="12.5">🚩 DNB · 24-25 juin</text>
+<text x="30" y="212" font-size="11" font-style="italic" fill="#64748b">Calendrier officiel — académie de Montpellier (zone C) · mis à jour le 21 décembre</text>
 </svg>
