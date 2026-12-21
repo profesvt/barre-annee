@@ -59,17 +59,23 @@ def main():
     W, X0, XW, Y = 860, 30, 800, 92
     seg, leg = "", ""
     lx, ly = 30, 150
+    items = []
     for n, d, f in courantes:
         c = COUL.get(n, "#f472b6")
         g = max(0, (d - debut).days / total) * XW
         w = max(8, ((min(f, fin) - max(d, debut)).days) / total * XW)
         seg += f'<rect x="{X0+g:.1f}" y="{Y}" width="{w:.1f}" height="26" fill="{c}"/>'
-        txt = f"{EMO.get(n,'🏖️')} {n} · {fmt(d)}"
-        lw = 40 + len(txt) * 7
-        if lx + lw > W - 20: lx, ly = 30, ly + 28
+        items.append((c, f"{EMO.get(n,'🏖️')} {n}"))
+    # drapeau DNB (24-25 juin)
+    pdnb = (date(an+1, 6, 24) - debut).days / total * XW
+    seg += f'<rect x="{X0+pdnb:.1f}" y="{Y}" width="10" height="26" fill="#dc2626"/>'
+    flag = f'<text x="{X0+pdnb:.1f}" y="{Y-4}" font-size="22">🚩</text>'
+    items.append(("#dc2626", "🚩 DNB · 24-25 juin"))
+    for c, txt in items:
+        lw = 34 + len(txt) * 7
         leg += (f'<rect x="{lx}" y="{ly-15}" width="{lw}" height="22" rx="11" fill="#fff" stroke="{c}"/>'
                 f'<circle cx="{lx+12}" cy="{ly-4}" r="5" fill="{c}"/><text x="{lx+23}" y="{ly}" font-size="12.5">{txt}</text>')
-        lx += lw + 10
+        lx += lw + 8
     H = ly + 40
     px = X0 + pos * XW
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#1a1a2e">
@@ -82,7 +88,7 @@ def main():
 <rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13" fill="#e2e8f0"/>
 <g clip-path="url(#c)">{seg}<rect x="{X0}" y="{Y}" width="{pos*XW:.1f}" height="26" fill="url(#g)" opacity=".88"/></g>
 <rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13" fill="none" stroke="#1a1a2e" stroke-width="2"/>
-<text x="{px:.1f}" y="{Y-4}" font-size="28" text-anchor="middle">🎒</text>
+{flag}<text x="{px:.1f}" y="{Y-4}" font-size="28" text-anchor="middle">🎒</text>
 {leg}
 <text x="30" y="{H-12}" font-size="11" font-style="italic" fill="#64748b">Calendrier officiel — académie de {LOCATION} (zone C) · mis à jour le {fmt(auj)}</text>
 </svg>'''
