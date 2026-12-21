@@ -11,14 +11,24 @@ EMO = {"Toussaint": "🍂", "Noël": "🎄", "Hiver": "⛷️", "Printemps": "�
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
 
-KORO = """<g transform="translate({x:.1f},{y})">
-<circle cx="0" cy="0" r="17" fill="#ffe14d" stroke="#1a1a2e" stroke-width="2"/>
-<path d="M-12 -9 Q0 -14 12 -9 M-15 -2 Q0 -8 15 -2" stroke="#e8b800" stroke-width="1.6" fill="none"/>
-<ellipse cx="-6" cy="-3" rx="3.4" ry="4.2" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="-5.5" cy="-3" r="1.4" fill="#1a1a2e"/>
-<ellipse cx="6" cy="-3" rx="3.4" ry="4.2" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="6.5" cy="-3" r="1.4" fill="#1a1a2e"/>
-<path d="M-10 4 Q0 17 10 4 Q0 8 -10 4 Z" fill="#1a1a2e"/>
-<path d="M-6 6.5 Q0 9 6 6.5" stroke="#fff" stroke-width="1.4" fill="none"/>
-<circle cx="-12" cy="3" r="2.2" fill="#fb923c" opacity=".7"/><circle cx="12" cy="3" r="2.2" fill="#fb923c" opacity=".7"/>
+KORO = """<g transform="translate({x:.1f},{y}) scale(1.15)">
+<g fill="none" stroke-linecap="round">
+<path d="M-8 13 Q-12 20 -7 25 Q-4 29 -9 33" stroke="#1a1a2e" stroke-width="6.5"/>
+<path d="M0 14 Q4 22 -1 27 Q-4 31 1 35" stroke="#1a1a2e" stroke-width="6.5"/>
+<path d="M8 13 Q12 20 7 25 Q4 29 9 33" stroke="#1a1a2e" stroke-width="6.5"/>
+<path d="M-8 13 Q-12 20 -7 25 Q-4 29 -9 33" stroke="#ffd93b" stroke-width="3.8"/>
+<path d="M0 14 Q4 22 -1 27 Q-4 31 1 35" stroke="#ffd93b" stroke-width="3.8"/>
+<path d="M8 13 Q12 20 7 25 Q4 29 9 33" stroke="#ffd93b" stroke-width="3.8"/>
+</g>
+<circle cx="0" cy="0" r="16" fill="#ffd93b" stroke="#1a1a2e" stroke-width="2"/>
+<path d="M-13 -5 Q0 -9 13 -5 M-14 3 Q0 -1 14 3 M-6 -14 Q-9 0 -6 12 M6 -14 Q9 0 6 12" stroke="#e6b400" stroke-width=".9" fill="none" opacity=".8"/>
+<circle cx="-6" cy="-2" r="3.6" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="-5.6" cy="-2" r="1.1" fill="#1a1a2e"/>
+<circle cx="6" cy="-2" r="3.6" fill="#fff" stroke="#1a1a2e" stroke-width="1"/><circle cx="6.4" cy="-2" r="1.1" fill="#1a1a2e"/>
+<path d="M-12 5 Q0 15 12 5" stroke="#1a1a2e" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-12 5 l-2 -2 M12 5 l2 -2" stroke="#1a1a2e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M-10 -10 L-10 -17 Q0 -13 10 -17 L10 -10 Q0 -7 -10 -10 Z" fill="#111" stroke="#fff" stroke-width=".6"/>
+<polygon points="-23,-19 0,-28 23,-19 0,-11" fill="#111" stroke="#fff" stroke-width=".8"/>
+<path d="M21 -19.5 L23 -8" stroke="#f5b301" stroke-width="1.4"/><circle cx="23" cy="-7" r="1.8" fill="#f5b301"/>
 </g>"""
 
 def fmt(d): return f"{d.day} {MOIS[d.month-1]}"
@@ -67,9 +77,9 @@ def main():
         else: nb, cible = (fin-auj).days, "les grandes vacances"
         msg = f"📚 Plus que {nb} jour{'s' if nb > 1 else ''} avant {cible} !"
 
-    W, X0, XW, Y = 860, 30, 800, 92
+    W, X0, XW, Y = 860, 30, 800, 126
     seg, leg = "", ""
-    lx, ly = 30, 150
+    lx, ly = 30, 184
     items = []
     for n, d, f in courantes:
         c = COUL.get(n, "#f472b6")
@@ -93,13 +103,13 @@ def main():
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#34d399"/><stop offset=".6" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
 <clipPath id="c"><rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13"/></clipPath></defs>
 <rect x="2" y="2" width="{W-4}" height="{H-4}" rx="14" fill="#f0fdf4" stroke="#1a1a2e" stroke-width="2"/>
-<text x="30" y="38" font-size="20" font-weight="700">🎒 Où en est-on dans l’année ?</text>
+<text x="30" y="38" font-size="20" font-weight="700">🎓 Où en est-on dans l’année ?</text>
 <text x="{W-30}" y="38" font-size="14" font-weight="700" fill="#047857" text-anchor="end">{round(pos*100)} % de l’année faite</text>
 <text x="30" y="64" font-size="15.5">{msg}</text>
 <rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13" fill="#e2e8f0"/>
 <g clip-path="url(#c)">{seg}<rect x="{X0}" y="{Y}" width="{pos*XW:.1f}" height="26" fill="url(#g)" opacity=".88"/></g>
 <rect x="{X0}" y="{Y}" width="{XW}" height="26" rx="13" fill="none" stroke="#1a1a2e" stroke-width="2"/>
-{flag}{KORO.format(x=px, y=Y-4)}
+{flag}{KORO.format(x=px, y=Y-16)}
 {leg}
 <text x="30" y="{H-12}" font-size="11" font-style="italic" fill="#64748b">Calendrier officiel — académie de {LOCATION} (zone C) · mis à jour le {fmt(auj)}</text>
 </svg>'''
@@ -125,7 +135,7 @@ def main():
     html = f'''<!-- wp:group {{"align":"wide","layout":{{"type":"default"}}}} -->
 <div class="wp-block-group alignwide"><!-- wp:html -->
 <div style="margin:24px 0 20px;padding:18px 22px;border:2px solid #1a1a2e;border-radius:12px;background:#f0fdf4;color:#1a1a2e;box-sizing:border-box;">
-<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline;"><strong style="font-size:19px;">🎒 Où en est-on dans l’année ?</strong><span style="font-size:14px;font-weight:700;color:#047857;">{round(p)} % de l’année faite</span></div>
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline;"><strong style="font-size:19px;">🎓 Où en est-on dans l’année ?</strong><span style="font-size:14px;font-weight:700;color:#047857;">{round(p)} % de l’année faite</span></div>
 <div style="margin:6px 0 30px;font-size:15px;">{msg}</div>
 <div style="position:relative;height:26px;border-radius:13px;background:#e2e8f0;border:2px solid #1a1a2e;">
 <div style="position:absolute;left:0;top:0;height:100%;width:{p:.2f}%;background-color:#34d399;border-radius:11px 0 0 11px;"></div>{segs}
